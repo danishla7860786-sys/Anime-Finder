@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://remix-anime-finder-8939.ai.studio/sitemap.xml

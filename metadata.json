@@ -1,0 +1,8 @@
+{
+  "name": "Anime Finder",
+  "description": "Anime Finder helps you discover anime through AI-powered recommendations, genres, favorite shows, anime details and personalized searches.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

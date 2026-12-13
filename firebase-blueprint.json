@@ -1,0 +1,60 @@
+{
+  "entities": {
+    "AdImpression": {
+      "title": "AdImpression",
+      "description": "Anonymized ad impression record",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "User ID" },
+        "zoneId": { "type": "string", "description": "Ad Zone ID" },
+        "timestamp": { "type": "string", "format": "date-time", "description": "Impression timestamp" }
+      },
+      "required": ["userId", "zoneId", "timestamp"]
+    },
+    "User": {
+      "title": "User",
+      "description": "User profile data",
+      "type": "object",
+      "properties": {
+        "displayName": { "type": "string" },
+        "email": { "type": "string" },
+        "photoURL": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["displayName", "email", "createdAt"]
+    },
+    "AnimeListItem": {
+      "title": "AnimeListItem",
+      "description": "User's anime list item",
+      "type": "object",
+      "properties": {
+        "animeId": { "type": "string" },
+        "title": { "type": "string" },
+        "coverImage": { "type": "string" },
+        "status": { "type": "string", "enum": ["Watching", "Completed", "Planning", "Paused", "Dropped"] },
+        "score": { "type": "number" },
+        "progress": { "type": "number" },
+        "totalEpisodes": { "type": "number" },
+        "notes": { "type": "string" },
+        "addedAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["animeId", "title", "status", "addedAt"]
+    }
+  },
+  "firestore": {
+    "ad_impressions": {
+      "schema": { "$ref": "AdImpression" },
+      "description": "Collection of ad impressions"
+    },
+    "users": {
+      "schema": { "$ref": "User" },
+      "description": "Collection of users"
+    },
+    "users/{userId}/animeLists": {
+      "schema": { "$ref": "AnimeListItem" },
+      "description": "Collection of user anime list items"
+    }
+  }
+}

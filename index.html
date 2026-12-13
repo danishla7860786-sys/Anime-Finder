@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <script>
+      window.onerror = function(message, source, lineno, colno, error) {
+        if (typeof message === 'string' && message.includes('Script error.')) return true;
+        return false;
+      };
+      window.addEventListener('error', function(event) {
+        if (!event.message || (typeof event.message === 'string' && event.message.includes('Script error.')) || event.filename === '') {
+          event.preventDefault();
+          return true;
+        }
+      }, true);
+      window.addEventListener('unhandledrejection', function(event) {
+        event.preventDefault();
+      });
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anime Finder – Discover Anime, Recommendations &amp; New Series</title>
+    <meta name="description" content="Anime Finder helps you discover anime through AI-powered recommendations, genres, favorite shows, anime details and personalized searches." />
+    <meta name="keywords" content="Anime Finder, discover anime, anime recommendations, new anime series, where to watch anime, anime streaming guide, find anime by genre, anime episode guide" />
+    <link rel="canonical" href="https://remix-anime-finder-8939.ai.studio/" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#020617" />
+        <!-- Service worker cleanup to ensure no background ad workers remain -->
+    <script>
+      if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.getRegistrations().then(function(registrations) {
+          for (var i = 0; i < registrations.length; i++) {
+            registrations[i].unregister();
+          }
+        });
+      }
+    </script>
+    
+    <!-- Website & Applet Logo Icons -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
+    <link rel="icon" type="image/png" sizes="512x512" href="/icon-512.png" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="preload" as="image" href="/hero-cinematic.jpg" fetchpriority="high" />
+
+    <!-- Open Graph Metadata -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Anime Finder – Discover Anime, Recommendations &amp; New Series" />
+    <meta property="og:description" content="Anime Finder helps you discover anime through AI-powered recommendations, genres, favorite shows, anime details and personalized searches." />
+    <meta property="og:url" content="https://remix-anime-finder-8939.ai.studio/" />
+    <meta property="og:image" content="https://remix-anime-finder-8939.ai.studio/og-preview.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Anime Finder - Discover Anime, Recommendations &amp; New Series" />
+    <meta property="og:site_name" content="Anime Finder" />
+    <meta property="og:logo" content="https://remix-anime-finder-8939.ai.studio/logo.png" />
+
+    <!-- Twitter Card Metadata -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Anime Finder – Discover Anime, Recommendations &amp; New Series" />
+    <meta name="twitter:description" content="Anime Finder helps you discover anime through AI-powered recommendations, genres, favorite shows, anime details and personalized searches." />
+    <meta name="twitter:image" content="https://remix-anime-finder-8939.ai.studio/og-preview.jpg" />
+    <meta name="twitter:image:alt" content="Anime Finder - Discover Anime, Recommendations &amp; New Series" />
+
+    <!-- JSON-LD Structured Data: WebSite -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Anime Finder",
+      "alternateName": [
+        "Anime Finder",
+        "Remix Anime Finder",
+        "https://remix-anime-finder-8939.ai.studio"
+      ],
+      "url": "https://remix-anime-finder-8939.ai.studio/",
+      "description": "Anime Finder helps you discover anime through AI-powered recommendations, genres, favorite shows, anime details and personalized searches.",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://remix-anime-finder-8939.ai.studio/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+    </script>
+
+    <!-- JSON-LD Structured Data: Organization -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Anime Finder",
+      "url": "https://remix-anime-finder-8939.ai.studio/",
+      "logo": "https://remix-anime-finder-8939.ai.studio/logo.png",
+      "description": "Anime Finder provides AI-powered anime recommendations, verified episode breakdowns, and official streaming platform guides."
+    }
+    </script>
+    <meta name="google-site-verification" content="google63e45c91a482ea2b" />
+    <meta name="google-site-verification" content="google68c5b0f6c34ae764" />
+    <meta name="referrer" content="no-referrer-when-downgrade" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  </head>
+  <body class="bg-slate-950 text-slate-100 antialiased selection:bg-rose-500 selection:text-white min-h-screen">
+    <div id="root">
+      <!-- Pre-rendered semantic SEO content available in initial HTML response -->
+      <main class="max-w-4xl mx-auto px-4 py-8 text-left space-y-8">
+        <header class="text-center space-y-3 mb-8">
+          <h1 class="text-3xl sm:text-5xl font-black text-white tracking-tight">
+            Anime Finder – Discover Anime, Recommendations &amp; New Series
+          </h1>
+          <p class="text-zinc-300 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
+            Anime Finder helps you discover anime through AI-powered recommendations, genres, favorite shows, anime details and personalized searches.
+          </p>
+        </header>
+
+        <!-- 1. Discover Your Next Anime -->
+        <section class="space-y-3">
+          <h2 class="text-xl sm:text-2xl font-bold text-white">Discover Your Next Anime</h2>
+          <p class="text-zinc-400 text-xs sm:text-sm leading-relaxed">
+            Anime Finder is an intelligent anime search engine engineered to help you navigate thousands of anime series effortlessly. Whether you are a lifelong fan looking for your next binge-worthy adventure or a newcomer curious about Japanese animation, our platform cross-references verified data from AniList and community databases to match your preferences with the best available shows.
+          </p>
+        </section>
+
+        <!-- 2. AI Anime Recommendations -->
+        <section class="space-y-3">
+          <h2 class="text-xl sm:text-2xl font-bold text-white">AI Anime Recommendations</h2>
+          <p class="text-zinc-400 text-xs sm:text-sm leading-relaxed">
+            Finding a great series should not feel like trial and error. Anime Finder leverages context-aware artificial intelligence to analyze story themes, pacing, character dynamics, and community ratings. When you ask natural questions like <em>"What anime should I watch if I liked Death Note?"</em> or <em>"Fast-paced psychological thrillers under 24 episodes"</em>, our assistant generates personalized recommendations complete with match scores and spoiler-free reasoning.
+          </p>
+        </section>
+
+        <!-- 3. Search Anime by Genre and Mood -->
+        <section class="space-y-3">
+          <h2 class="text-xl sm:text-2xl font-bold text-white">Search Anime by Genre and Mood</h2>
+          <p class="text-zinc-400 text-xs sm:text-sm leading-relaxed">
+            Filter your search by specific tastes and viewing moods. Discover high-stakes Shounen battles, heartwarming romance comedies, thought-provoking Sci-Fi, cozy slice-of-life stories, or dark fantasy epics. You can also specify episode constraints, release eras, or audio dub preferences (including English and Hindi dubbed availability) to find the exact format that fits your schedule.
+          </p>
+        </section>
+
+        <!-- 4. Find Anime Similar to Your Favorites -->
+        <section class="space-y-3">
+          <h2 class="text-xl sm:text-2xl font-bold text-white">Find Anime Similar to Your Favorites</h2>
+          <p class="text-zinc-400 text-xs sm:text-sm leading-relaxed">
+            Loved a particular anime and craving more stories with similar worldbuilding or character chemistry? Use our similarity engine to locate titles that share thematic DNA with your favorite franchises. Compare narrative pacing, animation style, and character archetypes side-by-side to discover spiritual successors to classics.
+          </p>
+        </section>
+
+        <!-- 5. Explore New and Trending Anime -->
+        <section class="space-y-3">
+          <h2 class="text-xl sm:text-2xl font-bold text-white">Explore New and Trending Anime</h2>
+          <p class="text-zinc-400 text-xs sm:text-sm leading-relaxed">
+            Stay up to date with currently airing seasonal series and highly anticipated upcoming releases. Our live catalogues track broadcasting status, premiere schedules, episode releases, and viewer trends so you never miss a breakout hit or the next season of an ongoing favorite.
+          </p>
+
+          <!-- Crawlable Internal Links to Real Anime Detail Pages -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 pt-2">
+            <a href="/anime/solo-leveling" class="p-3 rounded-xl bg-zinc-950/70 hover:bg-zinc-800/90 border border-zinc-800 hover:border-indigo-500/40 text-left transition-all">
+              <span class="block font-bold text-white text-xs truncate">Solo Leveling</span>
+              <span class="block text-[10px] text-zinc-500 mt-0.5">Action / Fantasy • 2024</span>
+              <span class="block text-[10px] font-semibold text-cyan-400 mt-1">Details &amp; Streaming →</span>
+            </a>
+            <a href="/anime/attack-on-titan" class="p-3 rounded-xl bg-zinc-950/70 hover:bg-zinc-800/90 border border-zinc-800 hover:border-indigo-500/40 text-left transition-all">
+              <span class="block font-bold text-white text-xs truncate">Attack on Titan</span>
+              <span class="block text-[10px] text-zinc-500 mt-0.5">Action / Mystery • 2013</span>
+              <span class="block text-[10px] font-semibold text-cyan-400 mt-1">Details &amp; Streaming →</span>
+            </a>
+            <a href="/anime/demon-slayer-kimetsu-no-yaiba" class="p-3 rounded-xl bg-zinc-950/70 hover:bg-zinc-800/90 border border-zinc-800 hover:border-indigo-500/40 text-left transition-all">
+              <span class="block font-bold text-white text-xs truncate">Demon Slayer</span>
+              <span class="block text-[10px] text-zinc-500 mt-0.5">Action / Supernatural • 2019</span>
+              <span class="block text-[10px] font-semibold text-cyan-400 mt-1">Details &amp; Streaming →</span>
+            </a>
+            <a href="/anime/jujutsu-kaisen" class="p-3 rounded-xl bg-zinc-950/70 hover:bg-zinc-800/90 border border-zinc-800 hover:border-indigo-500/40 text-left transition-all">
+              <span class="block font-bold text-white text-xs truncate">JUJUTSU KAISEN</span>
+              <span class="block text-[10px] text-zinc-500 mt-0.5">Action / Supernatural • 2020</span>
+              <span class="block text-[10px] font-semibold text-cyan-400 mt-1">Details &amp; Streaming →</span>
+            </a>
+            <a href="/anime/one-piece" class="p-3 rounded-xl bg-zinc-950/70 hover:bg-zinc-800/90 border border-zinc-800 hover:border-indigo-500/40 text-left transition-all">
+              <span class="block font-bold text-white text-xs truncate">One Piece</span>
+              <span class="block text-[10px] text-zinc-500 mt-0.5">Adventure / Fantasy • 1999</span>
+              <span class="block text-[10px] font-semibold text-cyan-400 mt-1">Details &amp; Streaming →</span>
+            </a>
+            <a href="/anime/death-note" class="p-3 rounded-xl bg-zinc-950/70 hover:bg-zinc-800/90 border border-zinc-800 hover:border-indigo-500/40 text-left transition-all">
+              <span class="block font-bold text-white text-xs truncate">Death Note</span>
+              <span class="block text-[10px] text-zinc-500 mt-0.5">Psychological • 2006</span>
+              <span class="block text-[10px] font-semibold text-cyan-400 mt-1">Details &amp; Streaming →</span>
+            </a>
+            <a href="/anime/chainsaw-man" class="p-3 rounded-xl bg-zinc-950/70 hover:bg-zinc-800/90 border border-zinc-800 hover:border-indigo-500/40 text-left transition-all">
+              <span class="block font-bold text-white text-xs truncate">Chainsaw Man</span>
+              <span class="block text-[10px] text-zinc-500 mt-0.5">Dark Fantasy • 2022</span>
+              <span class="block text-[10px] font-semibold text-cyan-400 mt-1">Details &amp; Streaming →</span>
+            </a>
+            <a href="/anime/spy-x-family" class="p-3 rounded-xl bg-zinc-950/70 hover:bg-zinc-800/90 border border-zinc-800 hover:border-indigo-500/40 text-left transition-all">
+              <span class="block font-bold text-white text-xs truncate">Spy x Family</span>
+              <span class="block text-[10px] text-zinc-500 mt-0.5">Comedy / Slice of Life • 2022</span>
+              <span class="block text-[10px] font-semibold text-cyan-400 mt-1">Details &amp; Streaming →</span>
+            </a>
+          </div>
+        </section>
+
+        <!-- 6. Find Where to Watch Your Favorite Anime -->
+        <section class="space-y-3">
+          <h2 class="text-xl sm:text-2xl font-bold text-white">Find Where to Watch Your Favorite Anime</h2>
+          <p class="text-zinc-400 text-xs sm:text-sm leading-relaxed">
+            Anime Finder makes it straightforward to discover where to stream your favorite anime series legally and safely. For every title in our catalogue, we aggregate real-time release details, seasonal broadcast statuses, episode counts, and verified streaming destinations including Crunchyroll, Netflix, Hulu, and official distributor channels. We also disclose external site directories such as AnimeXstream and AniMovie so you have complete visibility into where series may be indexed. Regional broadcasting agreements vary significantly across territories, so our streaming guide helps you identify the right platform for your region while exploring related recommendations.
+          </p>
+        </section>
+
+        <!-- 7. Frequently Asked Questions -->
+        <section class="space-y-4">
+          <h2 class="text-xl sm:text-2xl font-bold text-white">Frequently Asked Questions</h2>
+          <div class="space-y-3.5">
+            <div class="bg-zinc-900/60 border border-zinc-800/80 p-4 rounded-xl">
+              <h3 class="text-sm font-bold text-white mb-1">Where can I find where to watch an anime?</h3>
+              <p class="text-xs text-zinc-400 leading-relaxed">
+                You can search for any anime using the search bar above or navigate directly to its dedicated detail page (for example, <code>/anime/solo-leveling</code>). Each anime page features a dedicated "Where to Watch" section listing verified legal streaming platforms such as Crunchyroll, Netflix, and Hulu, alongside external site directories.
+              </p>
+            </div>
+
+            <div class="bg-zinc-900/60 border border-zinc-800/80 p-4 rounded-xl">
+              <h3 class="text-sm font-bold text-white mb-1">How do I check an anime's episode information?</h3>
+              <p class="text-xs text-zinc-400 leading-relaxed">
+                Visit the anime's detail page to view its comprehensive Episode Guide. You will see verified total episode counts, broadcast status (such as Airing or Finished), season release years, and direct links to verified episode watch pages or official distributor listings.
+              </p>
+            </div>
+
+            <div class="bg-zinc-900/60 border border-zinc-800/80 p-4 rounded-xl">
+              <h3 class="text-sm font-bold text-white mb-1">Can I find anime similar to my favorite series?</h3>
+              <p class="text-xs text-zinc-400 leading-relaxed">
+                Yes! You can ask our AI assistant queries like "Anime like Solo Leveling" or click the "Find Similar" button on any anime detail page. Our recommendation engine cross-references themes, narrative pacing, genres, and community ratings to present curated series that share storytelling DNA with your favorites.
+              </p>
+            </div>
+
+            <div class="bg-zinc-900/60 border border-zinc-800/80 p-4 rounded-xl">
+              <h3 class="text-sm font-bold text-white mb-1">Why might streaming availability differ by country?</h3>
+              <p class="text-xs text-zinc-400 leading-relaxed">
+                Anime streaming licenses are negotiated and granted on a country-by-country or regional basis. A series licensed to Netflix or Hulu in North America might be exclusively streamed on Crunchyroll, Muse Asia, or Ani-One in other territories. We recommend confirming availability on your regional platform catalog.
+              </p>
+            </div>
+
+            <div class="bg-zinc-900/60 border border-zinc-800/80 p-4 rounded-xl">
+              <h3 class="text-sm font-bold text-white mb-1">What happens if a streaming link cannot be verified?</h3>
+              <p class="text-xs text-zinc-400 leading-relaxed">
+                We adhere to strict data integrity: if an exact episode destination or licensed streaming link cannot be independently verified, we never invent placeholder links. Instead, Anime Finder provides clear links to the anime's official information hub (such as AniList or official studio websites) so you can safely verify legitimate availability.
+              </p>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
